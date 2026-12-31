@@ -1,0 +1,33 @@
+# Local Python environments
+.venv/
+.gpu-deps/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Training inputs, local state and release bundles
+/raw/
+/datasets/
+/work/
+/logs/
+/records/
+/archive/
+/experiments/
+/提交包/
+/docs/架构参考/
+/artifacts/examples/
+/artifacts/runs/*/*
+!/artifacts/runs/*/results.csv
+/reports/qa*.jpg
+*.pt
+*.pt2
+*.zip
+*.db
+*.cache
